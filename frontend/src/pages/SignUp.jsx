@@ -58,7 +58,7 @@ const SignUp = () => {
     <div
       className="signup-container"
       style={{
-        backgroundImage: `url(${process.env.PUBLIC_URL}/bg2.webp)`,
+        backgroundImage: `url(${process.env.PUBLIC_URL}/bg2.jpg)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
